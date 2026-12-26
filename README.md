@@ -1,3 +1,11 @@
+<!-- brand:top -->
+![Platformer Controller 2D: Coyote time included.](.github/banner.png)
+
+![Godot 4](https://img.shields.io/badge/Godot-4-009b4c?labelColor=2e2e2e&logo=godotengine&logoColor=white) ![language GDScript](https://img.shields.io/badge/language-GDScript-009b4c?labelColor=2e2e2e) ![license MIT](https://img.shields.io/badge/license-MIT-009b4c?labelColor=2e2e2e)
+
+**[Portfolio](https://sen.duckenclaw.eu/portfolio/godot-game-kit)**
+<!-- /brand:top -->
+
 # Platformer Controller 2D (`platformer_controller_2d`)
 
 A state-machine 2D sidescroller character controller for Godot 4: walk/run/sprint/
@@ -35,3 +43,11 @@ walk/run movement, jumping and falling are always on.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<!-- brand:end -->
+---
+
+<a href="https://sen.duckenclaw.eu"><img src=".github/duckclaw-icon.png" width="40" alt="DuckenClaw"></a>
+
+Made by [DuckenClaw](https://sen.duckenclaw.eu), game developer and designer. More projects in my [portfolio](https://sen.duckenclaw.eu/portfolio).
+<!-- /brand:end -->
